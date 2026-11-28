@@ -1,0 +1,8 @@
+{
+  "name": "Metro Dash",
+  "description": "High-speed 3D urban railway endless runner with three-lane parkour, oncoming trains, hoverboards, power-ups, and graffiti-lined city tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
